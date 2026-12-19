@@ -10,18 +10,39 @@ body{
 nav {
     background-color: #174d36;
     color: white;
-    padding: 20px;
-
+    padding: 20px 30px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-
+    gap: 15px;
 }
+
+nav h2 {
+    font-size: 24px;
+}
+
+#nav-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
 #nav-links a {
     color: white;
     text-decoration: none;
+    font-size: 15px;
 }
+
+#nav-links a:hover {
+    color: #a8edb8;
+}
+
+#nav-links #active {
+    color: #a8edb8;
+}
+
 #hero {
     background-color: #dce9d8;
     padding:60px 30px;
@@ -77,5 +98,233 @@ nav {
     }
     #card{
         min-width: 0;
+    }
+}
+#container {
+    margin: 20px auto;
+    padding: 25px;
+    max-width: 1200px;
+}
+
+#container h1,
+#container h2 {
+    color: #174d36;
+    margin-bottom: 20px;
+}
+
+#customerForm {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 25px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #dce5df;
+}
+
+#customerForm label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #334155;
+}
+
+#customerForm input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f8faf9;
+}
+
+#customerForm input:focus {
+    outline: none;
+    border-color: #174d36;
+}
+
+#form-buttons {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+#saveBtn,
+#clearBtn,#searchBtn,#UpdateBtn,#DeleteBtn{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#saveBtn {
+    background-color: #174d36;
+    color: white;
+}
+
+#saveBtn:hover {
+    background-color: #287a50;
+}
+
+#clearBtn {
+    background-color: #e2e8e5;
+    color: #334155;
+}
+
+#clearBtn:hover {
+    background-color: #cbd5d1;
+}
+
+#searchBtn {
+    background-color: #64748b;
+    color: white;
+}
+
+#searchBtn:hover {
+    background-color: #475569;
+}
+
+#UpdateBtn {
+    background-color: #3b82c4;
+    color: white;
+}
+
+#UpdateBtn:hover {
+    background-color: #2563a6;
+}
+
+#DeleteBtn {
+    background-color: #c94b50;
+    color: white;
+}
+
+#DeleteBtn:hover {
+    background-color: #a93238;
+}
+
+
+#table-container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #dce5df;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #174d36;
+    color: white;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+@media (max-width: 768px) {
+    #container {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    #customerForm {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+}
+main {
+    margin: 20px auto;
+    padding: 25px;
+    max-width: 1200px;
+}
+
+main h1,
+main h2 {
+    color: #174d36;
+    margin-bottom: 20px;
+}
+
+#productForm {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #dce5df;
+    margin-bottom: 25px;
+}
+
+#formGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+#productForm label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #334155;
+}
+
+#productForm input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f8faf9;
+}
+
+#productForm input:focus {
+    outline: none;
+    border-color: #174d36;
+}
+
+#buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+#tableContainer {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #dce5df;
+    overflow-x: auto;
+}
+
+#productTable img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+#productTable tr:hover {
+    background-color: #f5f7f2;
+}
+
+@media (max-width: 768px) {
+    main {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    #formGrid {
+        grid-template-columns: 1fr;
+    }
+
+    #productForm {
+        padding: 15px;
     }
 }
