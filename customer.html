@@ -4,60 +4,87 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Customers | DailyMart</title>
+
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
+
     <nav>
-      <h2>DailyMart</h2>
-      <div id="nav-links">
-        <a href="index.html">Home</a>
-        <a href="customer.html">Customer</a>
-        <a href="product.html">Products</a>
-        <a href="placeOrder.html">POS</a>
-        <a href="orders.html">Orders</a>
-      </div>
+        <h2>
+            <i class="fa-solid fa-basket-shopping"></i>
+            DailyMart 
+        </h2>
+
+        <div id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="customer.html" id="active">Customer</a>
+            <a href="product.html">Products</a>
+            <a href="placeOrder.html">POS</a>
+            <a href="orders.html">Orders</a>
+        </div>
     </nav>
-    <div id="container">
+
+    <main id="container">
+
         <h1>Customer Management</h1>
-        <form id="customerForm">
 
-    <div>
-        <label for="customerId">Customer ID</label>
-        <input type="text" id="customerId" required>
-    </div>
+        <section id="customerForm">
 
-    <div>
-        <label for="customerName">Full Name</label>
-        <input type="text" id="customerName" required>
-    </div>
+            <div>
+                <label for="customerId">Customer ID</label>
+                <input type="text" id="customerId" required>
+            </div>
 
-    <div>
-        <label for="customerPhone">Phone Number</label>
-        <input type="tel" id="customerPhone" required>
-    </div>
+            <div>
+                <label for="customerName">Full Name</label>
+                <input type="text" id="customerName" required>
+            </div>
 
-    <div>
-        <label for="customerAddress">Address</label>
-        <input type="text" id="customerAddress" required>
-    </div>
+            <div>
+                <label for="customerPhone">Phone Number</label>
+                <input type="tel" id="customerPhone" required>
+            </div>
 
-    <div id="form-buttons">
-        <button type="button" id="saveBtn" onclick=saveCustomer()>Save Customer</button>
-        <button type="button" id="clearBtn" onclick=clearCustomer() >Clear</button>
-        <button type="button" id="searchBtn" onclick=searchCustomer() >Search Customer</button>
-        <button type="button" id="UpdateBtn" onclick=updateCustomer() >Update Customer</button>
-        <button type="button" id="DeleteBtn" onclick=deleteCustomer() >Delete</button>
-    </div>
+            <div>
+                <label for="customerAddress">Address</label>
+                <input type="text" id="customerAddress" required>
+            </div>
 
-</form>
+            <div id="form-buttons">
 
-        </form>
+                <button type="button" id="saveBtn" onclick="saveCustomer()">
+                    Save Customer
+                </button>
+
+                <button type="button" id="clearBtn" onclick="clearCustomer()">
+                    Clear
+                </button>
+
+                <button type="button" id="searchBtn" onclick="searchCustomer()">
+                    Search Customer
+                </button>
+
+                <button type="button" id="UpdateBtn" onclick="updateCustomer()">
+                    Update Customer
+                </button>
+
+                <button type="button" id="DeleteBtn" onclick="deleteCustomer()">
+                    Delete
+                </button>
+
+            </div>
+
+        </section>
+
         <h2>Customer List</h2>
-        <div id="table-container">
+
+        <section id="table-container">
+
             <table>
                 <thead>
                     <tr>
-                       <th>ID</th>
+                        <th>ID</th>
                         <th>Name</th>
                         <th>Phone</th>
                         <th>Address</th>
@@ -67,10 +94,16 @@
                 <tbody id="customerTable">
                 </tbody>
             </table>
-        </div>
 
-    </div>
-     <script src="js/customer.js"></script>
-    
+        </section>
+
+    </main>
+
+    <footer id="homeFooter">
+        <p>&copy; 2026 DailyMart  | Supermarket Management System</p>
+    </footer>
+
+    <script src="js/customer.js"></script>
+
 </body>
 </html>

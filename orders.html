@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orders | DailyMart</title>
+     <link rel="stylesheet" href="css/style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <h2>
+            <i class="fa-solid fa-basket-shopping"></i>
+            DailyMart 
+        </h2>
+
+        <div id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="customer.html">Customers</a>
+            <a href="product.html">Products</a>
+            <a href="placeOrder.html">POS</a>
+            <a href="orders.html" id="active">Orders</a>
+        </div>
+    </nav>
+
+    <main id="container">
+
+        <h1>Order Management</h1>
+
+        <section id="manageOrderForm">
+
+            <div>
+                <label for="orderId">Order ID</label>
+                <input type="text" id="orderId">
+            </div>
+
+            <div>
+                <label for="customerSelect">Customer</label>
+                <select id="customerSelect">
+                    <option value="">Select Customer</option>
+                </select>
+            </div>
+
+            <div id="form-buttons">
+                <button id="searchBtn" onclick="searchOrder()">Search Order</button>
+                <button id="UpdateBtn" onclick="updateOrder()">Update Order</button>
+                <button id="DeleteBtn" onclick="deleteOrder()">Delete Order</button>
+                <button id="clearBtn" onclick="clearOrder()">Clear</button>
+            </div>
+
+        </section>
+
+        <h2>Order History</h2>
+
+        <section id="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Customer</th>
+                        <th>Products</th>
+                        <th>Subtotal</th>
+                        <th>Tax</th>
+                        <th>Final Bill</th>
+                    </tr>
+                </thead>
+
+                <tbody id="orderTable">
+                </tbody>
+            </table>
+        </section>
+        <footer id="homeFooter">
+            <p>&copy;2026 DailyMart  | Supermarket Management System</p>
+        </footer>
+
+    </main>
+
+    <script src="js/order.js"></script>
+
+</body>
+</html> 

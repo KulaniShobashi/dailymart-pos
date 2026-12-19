@@ -1,53 +1,89 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DailyMart POS</title>
 
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
     <nav>
-      <h2>DailyMart</h2>
-      <div id="nav-links">
-        <a href="index.html">Home</a>
-        <a href="customer.html">Customer</a>
-        <a href="product.html">Products</a>
-        <a href="placeOrder.html">POS</a>
-        <a href="orders.html">Orders</a>
-      </div>
+       <h2>
+            <i class="fa-solid fa-basket-shopping"></i>
+            DailyMart 
+        </h2>
+
+        <div id="nav-links">
+            <a href="index.html" id="active">Home</a>
+            <a href="customer.html">Customer</a>
+            <a href="product.html">Products</a>
+            <a href="placeOrder.html">POS</a>
+            <a href="orders.html">Orders</a>
+        </div>
     </nav>
 
-    <div id="hero">
-      <h1>Welcome to DailyMart</h1>
-      <p>Manage your supermarket with ease.</p>
-      <a id="btn" href="placeOrder.html">
-        Place Order
-      </a>
-    </div>
+    <section id="homeHero">
 
-    <div id ="cards">
-      <div id="card">
-        <h2>Customer</h2>
-        <p>Manage customer information.</p>
-        <a id=""btn href="product.html">Manage</a>
-      </div>
+        <div id="heroContent">
+            <p id="heroTag">SMART SUPERMARKET MANAGEMENT</p>
 
-      <div id="card">
-        <h2>Place Order</h2>
-        <p>Create new customer orders.<p>
-        <a id=""btn href="placeOrder.html">Start</a>
-      </div>
+            <h1>Welcome to DailyMart</h1>
 
-      <div id="card">
-        <h2>Orders</h2>
-        <p>Manage previous orders.<p>
-        <a id=""btn href="order.html">View</a>
-      </div>
-      
-    </div>
+            <p>Manage your customers, products and sales — all in one place.</p>
 
-    <script type="module" src="js/app.js"></script>
-  </body>
+            <a href="placeOrder.html" id="startOrderBtn">
+                Start New Order <i class="fa-solid fa-magnifying-glass"></i>
+            </a>
+        </div>
+
+        <div id="heroIcon"><i class="fa-solid fa-cart-shopping"></i></div>
+
+    </section>
+
+    <section id="quickAccess">
+
+        <h2>Quick Access</h2>
+
+        <div id="homeCards">
+
+            <article>
+                <div><i class="fa-solid fa-users"></i></div>
+                <h2>Customers</h2>
+                <p>Manage customer information.</p>
+                <a href="customer.html">Manage Customers <i class="fa-solid fa-magnifying-glass"></i></a>
+            </article>
+
+            <article>
+                <div><i class="fa-solid fa-boxes-stacked"></i></div>
+                <h2>Products</h2>
+                <p>Manage products and inventory.</p>
+                <a href="product.html">Manage Products <i class="fa-solid fa-magnifying-glass"></i></a>
+            </article>
+
+            <article>
+                <div><i class="fa-solid fa-cart-shopping"></i></div>
+                <h2>Point of Sale</h2>
+                <p>Create new orders and calculate bills.</p>
+                <a href="placeOrder.html">Place Order <i class="fa-solid fa-magnifying-glass"></i></a>
+            </article>
+
+            <article>
+                <div><i class="fa-solid fa-receipt"></i></div>
+                <h2>Order History</h2>
+                <p>View and manage previous orders.</p>
+                <a href="orders.html">View Orders <i class="fa-solid fa-magnifying-glass"></i></a>
+            </article>
+
+        </div>
+
+    </section>
+
+    <footer id="homeFooter">
+        <p>&copy; 2026 DailyMart  | Supermarket Management System</p>
+    </footer>
+
+</body>
 </html>

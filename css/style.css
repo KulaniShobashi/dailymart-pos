@@ -1,12 +1,14 @@
-*{
-    margin:0;
-    padding:0;
+* {
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
-body{
+
+body {
     font-family: Arial, Helvetica, sans-serif;
     background-color: #f5f7f2;
 }
+
 nav {
     background-color: #174d36;
     color: white;
@@ -22,6 +24,10 @@ nav h2 {
     font-size: 24px;
 }
 
+nav h2 i {
+    margin-right: 8px;
+}
+
 #nav-links {
     display: flex;
     align-items: center;
@@ -35,95 +41,186 @@ nav h2 {
     font-size: 15px;
 }
 
-#nav-links a:hover {
-    color: #a8edb8;
-}
-
+#nav-links a:hover,
 #nav-links #active {
     color: #a8edb8;
 }
 
-#hero {
-    background-color: #dce9d8;
-    padding:60px 30px;
-    margin: 20px;
-    border-radius: 10px;
-}
-#hero h1 {
-    color: #174d36;
-    margin-bottom: 15px;
-}
-#hero p{
-    margin-bottom: 20px;
-}
-#btn{
-    display:inline-block;
-    background-color: #174d36;
-    color:white;
-    padding: 10px 20px;
-    text-decoration: none;
-    border-radius: 5px;
-    border: none;
-    cursor:pointer;
-}
-#btn:hover {
-    background-color: #287a50 ;
-}
-#cards{
-    display: flex;
-    flex-wrap: wrap;
-    gap:20px;
-    padding: 20px;
-}
-#card {
-    flex: 1;
-    min-width: 220px;
-    background-color: white;
-    padding: 25px;
-    border-radius: 10px;
-}
-.card p{
-    margin-bottom: 20px;
-}
-@media (max-width: 768px){
-    nav{
-        flex-direction: column;
-        gap:20px;
-    }
-    #hero{
-        padding: 30px 20px;
-    }
-    #cards{
-        flex-direction: column;
-    }
-    #card{
-        min-width: 0;
-    }
-}
+main,
 #container {
     margin: 20px auto;
     padding: 25px;
     max-width: 1200px;
 }
 
+main h1,
+main h2,
 #container h1,
 #container h2 {
     color: #174d36;
     margin-bottom: 20px;
 }
 
-#customerForm {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
+#homeHero {
+    background: linear-gradient(120deg, #103b29, #287a50);
+    color: white;
+    margin: 30px;
+    padding: 65px 45px;
+    border-radius: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+#heroTag {
+    color: #c9edb8;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+#heroContent h1 {
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+#heroContent p {
+    line-height: 1.6;
     margin-bottom: 25px;
+}
+
+#heroIcon {
+    background-color: rgba(255, 255, 255, 0.08);
+    padding: 40px;
+    border-radius: 50%;
+}
+
+#heroIcon i {
+    font-size: 150px;
+    color: #d7edac;
+}
+
+#startOrderBtn {
+    display: inline-block;
+    background-color: #d7edac;
+    color: #174d36;
+    padding: 14px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+#startOrderBtn:hover {
+    background-color: white;
+}
+
+#quickAccess {
+    padding: 15px 30px;
+}
+
+#quickAccess h2 {
+    color: #174d36;
+    margin-bottom: 20px;
+}
+
+#homeCards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+#homeCards article {
+    background-color: white;
+    border: 1px solid #dce5df;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    transition: 0.3s;
+}
+
+#homeCards article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    border-color: #287a50;
+}
+
+#homeCards article div {
+    background-color: #e5efe2;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+#homeCards article div i {
+    color: #174d36;
+    font-size: 26px;
+}
+
+#homeCards h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+#homeCards p {
+    color: #64748b;
+    line-height: 1.6;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+#homeCards a {
+    color: #287a50;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#homeCards a:hover {
+    text-decoration: underline;
+}
+
+#homeCards a i,
+#startOrderBtn i {
+    margin-left: 8px;
+    font-size: 13px;
+}
+
+#homeFooter {
+    margin: 40px 30px 0;
+    padding: 25px;
+    border-top: 1px solid #dce5df;
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+}
+
+#customerForm,
+#productForm,
+#orderForm,
+#manageOrderForm {
     background-color: white;
     padding: 25px;
     border-radius: 10px;
     border: 1px solid #dce5df;
+    margin-bottom: 25px;
 }
 
-#customerForm label {
+#customerForm,
+#formGrid,
+#orderForm,
+#manageOrderForm {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+label {
     display: block;
     margin-bottom: 6px;
     font-weight: bold;
@@ -131,42 +228,55 @@ nav h2 {
     color: #334155;
 }
 
-#customerForm input {
+input,
+select {
     width: 100%;
+    min-width: 0;
     padding: 10px;
     border: 1px solid #ccc;
     border-radius: 5px;
     background-color: #f8faf9;
+    font-size: 14px;
 }
 
-#customerForm input:focus {
-    outline: none;
-    border-color: #174d36;
+input:focus,
+select:focus {
+    outline: 2px solid #174d36;
+    outline-offset: 1px;
 }
 
-#form-buttons {
-    grid-column: 1 / -1;
+input[readonly] {
+    background-color: #e9eeeb;
+}
+
+#form-buttons,
+#buttons {
     display: flex;
     gap: 10px;
-    margin-top: 10px;
     flex-wrap: wrap;
+    margin-top: 15px;
+    grid-column: 1 / -1;
 }
 
-#saveBtn,
-#clearBtn,#searchBtn,#UpdateBtn,#DeleteBtn{
+button {
     padding: 10px 20px;
     border: none;
     border-radius: 5px;
     cursor: pointer;
     font-size: 14px;
+    transition: 0.3s;
 }
 
-#saveBtn {
+#saveBtn,
+#addToCartBtn,
+#placeOrderBtn {
     background-color: #174d36;
     color: white;
 }
 
-#saveBtn:hover {
+#saveBtn:hover,
+#addToCartBtn:hover,
+#placeOrderBtn:hover {
     background-color: #287a50;
 }
 
@@ -189,25 +299,27 @@ nav h2 {
 }
 
 #UpdateBtn {
-    background-color: #3b82c4;
+    background-color: #2563a6;
     color: white;
 }
 
 #UpdateBtn:hover {
-    background-color: #2563a6;
+    background-color: #1e5087;
 }
 
-#DeleteBtn {
+#DeleteBtn,
+#cartTable button {
     background-color: #c94b50;
     color: white;
 }
 
-#DeleteBtn:hover {
+#DeleteBtn:hover,
+#cartTable button:hover {
     background-color: #a93238;
 }
 
-
-#table-container {
+#table-container,
+#tableContainer {
     background-color: white;
     padding: 20px;
     border-radius: 10px;
@@ -225,83 +337,15 @@ th {
     color: white;
 }
 
-th, td {
+th,
+td {
     padding: 12px;
     text-align: left;
     border-bottom: 1px solid #ddd;
 }
 
-@media (max-width: 768px) {
-    #container {
-        margin: 10px;
-        padding: 15px;
-    }
-
-    #customerForm {
-        grid-template-columns: 1fr;
-        padding: 15px;
-    }
-}
-main {
-    margin: 20px auto;
-    padding: 25px;
-    max-width: 1200px;
-}
-
-main h1,
-main h2 {
-    color: #174d36;
-    margin-bottom: 20px;
-}
-
-#productForm {
-    background-color: white;
-    padding: 25px;
-    border-radius: 10px;
-    border: 1px solid #dce5df;
-    margin-bottom: 25px;
-}
-
-#formGrid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
-}
-
-#productForm label {
-    display: block;
-    margin-bottom: 6px;
-    font-weight: bold;
-    font-size: 14px;
-    color: #334155;
-}
-
-#productForm input {
-    width: 100%;
-    padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    background-color: #f8faf9;
-}
-
-#productForm input:focus {
-    outline: none;
-    border-color: #174d36;
-}
-
-#buttons {
-    display: flex;
-    gap: 10px;
-    margin-top: 25px;
-    flex-wrap: wrap;
-}
-
-#tableContainer {
-    background-color: white;
-    padding: 20px;
-    border-radius: 10px;
-    border: 1px solid #dce5df;
-    overflow-x: auto;
+tbody tr:hover {
+    background-color: #f5f7f2;
 }
 
 #productTable img {
@@ -310,77 +354,8 @@ main h2 {
     object-fit: contain;
 }
 
-#productTable tr:hover {
-    background-color: #f5f7f2;
-}
-
-@media (max-width: 768px) {
-    main {
-        margin: 10px;
-        padding: 15px;
-    }
-
-    #formGrid {
-        grid-template-columns: 1fr;
-    }
-
-    #productForm {
-        padding: 15px;
-    }
-}
-#orderForm {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
-    margin-bottom: 25px;
-    background-color: white;
-    padding: 25px;
-    border-radius: 10px;
-    border: 1px solid #dce5df;
-}
-
-#orderForm label {
-    display: block;
-    margin-bottom: 6px;
-    font-weight: bold;
-    font-size: 14px;
-    color: #334155;
-}
-
-#orderForm input,
-#orderForm select {
-    width: 100%;
-    padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    background-color: #f8faf9;
-    font-size: 14px;
-}
-
-#orderForm input:focus,
-#orderForm select:focus {
-    outline: none;
-    border-color: #174d36;
-}
-
-#orderForm input[readonly] {
-    background-color: #e9eeeb;
-}
-
-#addToCartBtn,
-#placeOrderBtn {
-    background-color: #174d36;
-    color: white;
-    padding: 12px 20px;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    font-size: 14px;
-}
-
-#addToCartBtn:hover,
-#placeOrderBtn:hover {
-    background-color: #287a50;
+#cartTable button {
+    padding: 8px 15px;
 }
 
 #billSummary {
@@ -420,26 +395,77 @@ main h2 {
     margin-top: 10px;
 }
 
-#cartTable button {
-    background-color: #c94b50;
-    color: white;
-    padding: 8px 15px;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-#cartTable button:hover {
-    background-color: #a93238;
+@media (max-width: 1024px) {
+    #homeCards {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 @media (max-width: 768px) {
-    #orderForm {
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    main,
+    #container {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    #customerForm,
+    #formGrid,
+    #orderForm,
+    #manageOrderForm {
         grid-template-columns: 1fr;
+    }
+
+    #customerForm,
+    #productForm,
+    #orderForm,
+    #manageOrderForm {
         padding: 15px;
     }
 
     #billSummary {
         max-width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    #homeHero {
+        flex-direction: column;
+        text-align: center;
+        margin: 15px;
+        padding: 35px 20px;
+    }
+
+    #heroContent h1 {
+        font-size: 30px;
+    }
+
+    #heroIcon {
+        padding: 20px;
+    }
+
+    #heroIcon i {
+        font-size: 70px;
+    }
+
+    #homeCards {
+        grid-template-columns: 1fr;
+    }
+
+    #quickAccess {
+        padding: 15px;
+    }
+
+    #homeFooter {
+        margin: 20px 15px 0;
     }
 }
