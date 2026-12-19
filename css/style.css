@@ -328,3 +328,118 @@ main h2 {
         padding: 15px;
     }
 }
+#orderForm {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 25px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #dce5df;
+}
+
+#orderForm label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #334155;
+}
+
+#orderForm input,
+#orderForm select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f8faf9;
+    font-size: 14px;
+}
+
+#orderForm input:focus,
+#orderForm select:focus {
+    outline: none;
+    border-color: #174d36;
+}
+
+#orderForm input[readonly] {
+    background-color: #e9eeeb;
+}
+
+#addToCartBtn,
+#placeOrderBtn {
+    background-color: #174d36;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#addToCartBtn:hover,
+#placeOrderBtn:hover {
+    background-color: #287a50;
+}
+
+#billSummary {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #dce5df;
+    margin-top: 25px;
+    margin-left: auto;
+    max-width: 400px;
+}
+
+#billSummary div {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    color: #334155;
+}
+
+#billSummary hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+#finalBillRow {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#finalBill {
+    color: #174d36;
+}
+
+#placeOrderBtn {
+    width: 100%;
+    margin-top: 10px;
+}
+
+#cartTable button {
+    background-color: #c94b50;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#cartTable button:hover {
+    background-color: #a93238;
+}
+
+@media (max-width: 768px) {
+    #orderForm {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    #billSummary {
+        max-width: 100%;
+    }
+}
